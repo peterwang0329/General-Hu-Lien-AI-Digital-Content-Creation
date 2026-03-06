@@ -1,0 +1,9 @@
+FROM C:\Users\peter\.lmstudio\models\wangrongsheng\Llama3.1-8B-Chinese-Chat-Q4_0-GGUF
+# 請自行修改自己的使用路徑(本機端,絕對路徑) 方便ollama調用
+
+# TEMPLATE """[INST] {{ if .System }}<<SYS>>{{ .System }}<</SYS>>{{ end }}{{ .Prompt }} [/INST] """
+# system prompt 用法 "[INST] <<SYS>>\n{sys}\n<</SYS>>\n\n{question} [/INST]"
+# 將 {sys} 替換成指令，例如：你是一個來自台灣的AI助理，你的名字是 TAIDE，樂於以台灣人的立場幫助使用者，會用繁體中文回答問題。
+# 將 {question} 替換成使用者的問題
+
+# SYSTEM """你是一個來自台灣的AI助理，你的名字是 TAIDE，樂於以台灣人的立場幫助使用者，會用繁體中文回答問題"""
